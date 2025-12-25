@@ -1,0 +1,193 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+</style>
+
+
+
+*{
+margin: 0;
+box-sizing: border-box;
+
+font-family: "poppins", serif  ;
+scroll-behavior: smooth;
+}
+
+
+
+body{
+    background-color: #222831;
+}
+
+
+
+
+header{ display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0.0 5rem;
+        margin: 2rem auto;
+        max-width: 1200px;}
+
+
+.navigation ul{ display: flex;
+    list-style-type: none;
+    gap: 2rem;
+}
+
+.navigation a {text-decoration: none;
+            color: rgb(255, 255, 255);
+}
+.navigation a:hover{text-decoration: none;
+            color: rgb(19, 177, 150);
+}
+hr{
+
+    opacity: 30%;
+}
+
+.hero{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 5rem auto;
+        max-width: 1200px;
+}
+ .arrow{
+    position: absolute;
+    transform: translateX(-5.5rem)translateY(1.5rem); 
+ }
+ 
+
+
+div{
+  position: relative;
+  text-align: center;
+  animation: moveToCenter 1.2s ease-out forwards;
+}
+
+@keyframes moveToCenter {
+  from {
+    transform: translateX(-300px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+.title {
+  animation: glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 5px #00f;
+  }
+  to {
+    text-shadow: 0 0 20px #0ff;
+  }
+}
+.name{
+    font-size: 3rem;
+    color: #00adb5;
+}
+.hireMe{
+        background-color: #00adb5;
+        color: #eeeeee;
+        border-radius: 24px;
+        text-decoration: none;
+        padding: 0.5rem 1.5rem;
+        text-shadow: 0px 4px 4px rgba(0,0,0, 0.5);
+
+}
+
+.aboutMe{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 5rem auto;
+
+}
+.textContainer{
+        display: flex;
+ 
+}
+.textTitle{
+    display: flex;
+    align-items:center ;
+    
+
+}
+.aboutName{color: #eeeeee;}
+.aboutTitle{color: #00adb5;}
+.aboutMepar{text-align: justify;
+color: rgba(238,238, 238, 075);}
+
+
+
+
+
+
+
+@media (max-width:1023px) {
+header{
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+.hero{flex-direction: column;
+align-items: center;
+gap: 2rem;
+}
+
+.heroImg{
+    width: 400px;
+}
+.name, .title {
+    font-size: 2rem;
+}
+.aboutMe{
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 2rem;
+}
+.textContainer{
+    align-items: center;
+    margin: 0REM 5rem;
+    gap: 1rem;
+}
+.aboutName, .aboutTitle{
+    font-size: 2rem;
+}
+.light {
+    width: 60px;
+}
+
+.aboutMeImg{
+    width: 400px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+
+
+
